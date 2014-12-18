@@ -1,13 +1,13 @@
 项目从 [fb08b0b][0] 开始改为使用 UCI 配置各项功能，现将各个 UCI 选项做一下说明，方便在命令行下的配置。
 
-以下为常用的命令选项, 完整的选项可以参考 [官方Wiki][1]  
+**以下为常用的命令选项, 完整的选项可以参考 [官方Wiki][1]**  
 
  - 使用 `uci export chinadns` 查看当前的 UCI 配置文件  
  - 使用 `uci set chinadns.@chinadns[-1].option='value'` 修改/增加 `option`  
  - 使用 `uci delete chinadns.@chinadns[-1].option` 删除 `option`  
  - 使用 `uci commit chinadns` 提交对 UCI 配置文件的修改, 这样 UCI 配置才能生效  
 
-以下为有效的 `option`(可以使用 set 或者 delete 增删改)  
+**以下为有效的 `option`(可以使用 set 或者 delete 增删改)**  
 
  Option             | Description
  -------------------|-----------------------------------
@@ -17,7 +17,7 @@
  `iplist`           | 虚假 IP 列表
  `chnroute`         | Chnroute 文件
 
-命令示例
+**命令示例**
 
  - 修改本地端口  
   >`uci set chinadns.@chinadns[-1].port='5354'`

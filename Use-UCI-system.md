@@ -7,7 +7,7 @@
  - 使用 `uci delete chinadns.@chinadns[-1].option` 删除 `option`  
  - 使用 `uci commit chinadns` 提交对 UCI 配置文件的修改, 这样 UCI 配置才能生效  
 
-**以下为有效的 `option`(可以使用 set 或者 delete 增删改)**  
+**以下为有效的 option (可以使用 set 或者 delete 增删改)**  
 
  Option             | Description
  -------------------|-----------------------------------

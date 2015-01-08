@@ -9,13 +9,15 @@
 
 **以下为有效的 option (可以使用 set 或者 delete 增删改)**  
 
- Option             | Description
- -------------------|-----------------------------------
- `enable`           | 总开关 `[0.关闭 1.开启]`
- `port`             | 本地端口
- `server`           | 上游服务器, 多个 IP 地址使用 <kbd>,</kbd> 隔开
- `iplist`           | 虚假 IP 列表
- `chnroute`         | Chnroute 文件
+ Option           | Description
+ -----------------|-----------------------------------
+ enable           | 总开关 `[0.关闭 1.开启]`
+ port             | 本地端口
+ server           | 上游服务器, 多个IP地址使用 <kbd>,</kbd> 隔开, 不能有空格
+ iplist           | 虚假IP列表
+ chnroute         | 国内路由表文件, 用于区分国内外IP
+ result_delay     | 延迟时间(秒), 返回正确结果所需的时间，默认: 0.3
+ bidirectional    | 启用双向过滤 `[0.关闭 1.开启]`
 
 **命令示例**
 
